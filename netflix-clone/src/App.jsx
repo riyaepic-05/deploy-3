@@ -6,9 +6,9 @@ import Login from './Pages/web/Login/Login'
 
 const App = () => {
   return (
-    <><><div>App</div>
+    <><>
       <Home /></>
-      <Login /></>
+    </>
   )
 }
 

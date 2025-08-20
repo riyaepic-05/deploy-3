@@ -1,23 +1,27 @@
- body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background-color: #141414;
-      color: white;
-    }
-
     /* Navbar */
     .navbar {
+      width: 90%;
+      padding: 20px 6%;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 15px 40px;
-      background-color: #141414;
-      position: sticky;
+      font-size: 14px;
+      /* margin: 0 30px; */
+      color: #e5e5e5;
+      position: fixed;
+      z-index: 1;
       top: 0;
+    }
+    .nav-left{
+        display: flex;
+        align-items: center;
+        gap: 50px;
+        cursor: pointer;
     }
 
     .logo {
-      width: 120px;
+      width: 90px;
+      margin-right: 20px;
     }
 
     .nav-links {
