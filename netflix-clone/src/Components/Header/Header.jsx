@@ -1,5 +1,10 @@
 import React from 'react';
 import './Header.css';
+import logo from '../../assets/assets/logo.png'
+import search_icon from '../../assets/assets/search_icon.svg'
+import bell_icon from '../../assets/assets/bell_icon.svg'
+import profile_img from '../../assets/assets/profile_img.png'
+import caret_icon from '../../assets/assets/caret_icon.svg'
 
 const Header = () => {
   return (
@@ -8,7 +13,7 @@ const Header = () => {
       <div className="nav-left">
         {/* Netflix Logo */}
         <img
-          src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg"
+          src={logo}
           className="logo"
           alt="Netflix Logo"
         />
@@ -26,12 +31,16 @@ const Header = () => {
 
       {/* Right Side */}
       <div className="nav-right">
-        <input type="text" placeholder="Search" />
-        <img
-          src="https://i.pravatar.cc/30"
-          className="profile"
-          alt="Profile"
-        />
+        <img src={search_icon} alt="" />
+        <p>Children</p>
+        <img src={bell_icon} alt="" />
+        <div className="nav-profile">
+          <img src={profile_img} alt="" />
+          <img src={caret_icon} alt="" />
+          <div className="dropdown">
+          <p>Sign Out of Netflix</p>
+        </div>
+        </div>
       </div>
     </div>
   );
